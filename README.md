@@ -95,3 +95,13 @@ The application also includes these direct developer-contact buttons in its side
 
 [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
+
+## License
+
+Copyright (C) 2026 SAVITAR.
+
+The original software source code is provided under the GNU General Public License version 3 only (**GPL-3.0-only**). See [LICENSE](LICENSE) for the complete license terms. The software is provided without warranty, as described in the license.
+
+The SAVITAR name, circular logo, application icon, and social-preview artwork are separate branding assets. See [BRANDING.md](BRANDING.md).
+
+The corresponding source for the Windows release is available from the [v1.0.2 release](https://github.com/Savigawd/Savitar-Display-Control/releases/tag/v1.0.2) and its tagged source archive.
