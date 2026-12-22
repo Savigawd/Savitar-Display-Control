@@ -7,7 +7,9 @@
 A lightweight, portable Windows utility for switching monitor inputs and adjusting supported hardware settings using DDC/CI. Manage multiple displays from one dashboard, without repeatedly reaching for the monitor's physical controls.
 
 **[Download V1.0.2 for Windows](https://github.com/Savigawd/Savitar-Display-Control/releases/download/v1.0.2/SAVITAR-Display-Control-v1.0.2-Windows.zip)** · [View all releases](https://github.com/Savigawd/Savitar-Display-Control/releases) · [Report a problem](https://github.com/Savigawd/Savitar-Display-Control/issues)
+## App Preview
 
+![SAVITAR Display Control Dashboard](assets/dashboard.png)
 ## Features
 
 | | |
