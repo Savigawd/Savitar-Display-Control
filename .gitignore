@@ -1,0 +1,27 @@
+# Build output
+build/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.tmp
+*.log
+
+# Local IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Private configuration and diagnostics
+settings.xml
+test-settings*.xml
+*.local
+.env
+.env.*
+diagnostics/
